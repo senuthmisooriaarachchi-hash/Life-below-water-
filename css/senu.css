@@ -1,0 +1,389 @@
+/* .volunteer-programs page css intergrated with home page's global.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-size: cover;
+    color: #333;
+    line-height: 1.6;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    flex: 1;
+}
+
+/* Navigation Bar (from global.css) */
+.nav-container {
+    display: flex;
+    justify-content: left;
+    align-items: left;
+    background: #4cb1ff;
+    padding: 15px 20px;
+    width: 97%;
+    position: relative;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    margin-right: auto;
+    padding-left: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: left;
+    gap: 50px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-links li {
+    display: inline;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    padding: 10px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #FFD700;
+}
+
+/* Header Styles */
+h1 {
+    color: #4cb1ff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    position: relative;
+    padding-top: 50px;
+}
+
+h1:after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 3px;
+    background-color: #4cb1ff;
+    margin: 10px auto;
+}
+
+h2 {
+    color: #4cb1ff;
+    margin-bottom: 15px;
+}
+
+/* Volunteer Programs Section */
+.volunteer-programs {
+    margin-bottom: 50px;
+}
+
+.sort-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.sort-dropdown {
+    padding: 8px 15px;
+    border: 2px solid #4cb1ff;
+    border-radius: 5px;
+    background-color: white;
+    color: #4cb1ff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.sort-dropdown:hover {
+    background-color: #f0f7fa;
+}
+
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+    max-height: 700px;
+    overflow-y: auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(76, 177, 255, 0.1);
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.program-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: white;
+}
+
+.program-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(76, 177, 255, 0.2);
+}
+
+.program-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.program-details {
+    padding: 20px;
+}
+
+.program-details h2 {
+    margin-top: 0;
+    font-size: 1.3rem;
+    color: #4cb1ff;
+}
+
+.program-details p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.program-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+    color: #4cb1ff;
+}
+
+.btn-primary {
+    background-color: #4cb1ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #0077b6;
+    transform: scale(1.05);
+}
+
+/* Ratings Section */
+.ratings-section {
+    margin-bottom: 50px;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(76, 177, 255, 0.1);
+}
+
+.overall-rating {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.overall-rating h2 {
+    font-size: 3rem;
+    color: #4cb1ff;
+    margin: 0;
+}
+
+.overall-rating p {
+    color: #666;
+    font-size: 1.1rem;
+}
+
+.review-cards {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding-bottom: 15px;
+}
+
+.review-card {
+    min-width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.review-card h3 {
+    margin-top: 0;
+    color: #4cb1ff;
+}
+
+.see-more {
+    color: #0077b6;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px 0;
+}
+
+.see-more:hover {
+    text-decoration: underline;
+}
+
+.review-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 15px;
+}
+
+/* Feedback Form */
+.feedback-section {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(76, 177, 255, 0.1);
+}
+
+.feedback-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #4cb1ff;
+}
+
+#review-form textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+#review-form textarea:focus {
+    border-color: #4cb1ff;
+    outline: none;
+}
+
+.rating-input {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.emoji-rating {
+    font-size: 2rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.emoji-rating:hover {
+    transform: scale(1.2);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn-secondary {
+    background-color: #ccc;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #bbb;
+    transform: scale(1.05);
+}
+
+/* Footer (from global.css) */
+footer {
+    background: #4cb1ff;
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    width: 100%;
+    position: relative;
+    margin-top: auto;
+    bottom: 0;
+    left: 0;
+}
+
+.footer-content {
+    padding: 15px;
+}
+
+.footer-content h1, .footer-content h2 {
+    color: white;
+    margin: 5px 0;
+}
+
+.social-icons {
+    margin: 15px 0;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 24px;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #FFD700;
+}
+
+.footer-links {
+    padding: 5px 0;
+}
+
+.footer-links a, .editors a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover, .editors a:hover {
+    color: #FFD700;
+    text-decoration: underline;
+}
+
+.editors {
+    padding: 5px 0;
+}
+
+.copyright {
+    padding: 5px 0 15px 0;
+}

@@ -1,0 +1,35 @@
+#content {
+    text-align: center;
+    padding-top: 100px;
+    color: rgb(255, 255, 255);
+}
+#middle_content {
+    color: #ffffff;
+    text-align: center;
+    font-size: large;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+#splash {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: url(../images/pic.jpg);
+    background-size: cover;
+    animation: fadeOut 4s 3s forwards; /* Starts fading out after 3s */
+}
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; visibility: hidden; }
+}
+#main {
+    position: fixed;
+    color: black;
+    opacity: 0;
+    animation: fadeIn 4s 6s forwards; /* Starts fading in after splash disappears */
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
